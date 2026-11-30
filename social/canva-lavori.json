@@ -1,12 +1,12 @@
 {
-  "day": "2026-11-23",
-  "url": "https://export-download.canva.com/KD-8c/DAHbt0KD-8c/-1/0/0002-6519483518454276212.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH4R7NKVBA%2F20261122%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261122T154922Z&X-Amz-Expires=62866&X-Amz-Signature=4f318582a98940845c9de225c1ab0177edeb9408651ca3412c591dc9c2182fd6&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2023%20Nov%202026%2009%3A17%3A08%20GMT",
-  "design_id": "DAHbt0KD-8c",
-  "mantra_n": 13,
-  "mantra": "AI has an answer for everything. The problem is that “everything”.",
+  "day": "2026-11-30",
+  "url": "https://export-download.canva.com/IfdJU/DAHcX8IfdJU/-1/0/0002-7104952191824592138.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T123319Z&X-Amz-Expires=72870&X-Amz-Signature=2a7d9c3cd6bcadea5dd7eaf6c520461853882a89d92e2458af5aa417ff3e58cf&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2008%3A47%3A49%20GMT",
+  "design_id": "DAHcX8IfdJU",
+  "mantra_n": 15,
+  "mantra": "You asked for a source. It wrote that too.",
   "ruoli": [
     "AI Engineer",
-    "Data Engineer",
-    "Machine Learning Engineer"
+    "Machine Learning Engineer",
+    "Data Engineer"
   ]
 }
