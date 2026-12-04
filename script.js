@@ -301,6 +301,7 @@
       if (HOME2 && window.matchMedia && matchMedia('(min-width: 721px)').matches) { schedule(60e3); return; }   // da computer il riquadro di Faindo sta fisso nella colonna (home2.js)
       if (HOME2 && (document.documentElement.classList.contains('h2-open') || formInView())) { schedule(30e3); return; }
       shown++; open = true;
+      if (window.faindEvent) window.faindEvent('newsletter-popup-shown');   // solo il conteggio, per capire quante volte compare
       el.hidden = false;
       el.classList.remove('is-out');
       el.offsetWidth;   // fa partire l'animazione di entrata (lenta, 1,6 secondi)
@@ -1362,7 +1363,7 @@
         body: JSON.stringify({ _subject: 'FAIND newsletter: nuova iscrizione (' + freq + ')', email: email, frequenza: freq, lingua: state.lang, fonte: fonte,
           consenso: 'sì, ' + new Date().toISOString(), _template: 'table', _captcha: 'false' })
       }).then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw new Error('no'); }); })
-        .then(function () { msg.className = base + ' is-ok'; msg.textContent = t('nl.ok'); form.reset(); nlPopup.subscribed(); if (done) done(); })
+        .then(function () { msg.className = base + ' is-ok'; msg.textContent = t('nl.ok'); form.reset(); nlPopup.subscribed(); if (window.faindEvent) window.faindEvent('newsletter-sent-' + fonte); if (done) done(); })
         .catch(function () { msg.className = base + ' is-err'; msg.textContent = t('nl.err'); })
         .then(function () { btn.disabled = false; });
     }
