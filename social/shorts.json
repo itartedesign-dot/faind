@@ -130,6 +130,16 @@
       "titolo": "L'AI che stima il rischio di allagamenti improvvisi in città fino a 24 ore prima #Shorts",
       "testo": "Per avere una strada allagata non serve sempre un fiume vicino: bastano piogge intense su una città. Google Research ha addestrato un modello di intelligenza artificiale a stimare il rischio di allagamenti improvvisi nelle aree urbane fino a 24 ore prima, usando previsioni del tempo e dati su terreno e urbanizzazione. È un lavoro di ricerca con celle di 20 chilometri: indica dove il rischio è alto, non strada per strada.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Zlydenko e Cohen, \"Protecting cities with AI-driven flash flood forecasting\", Google Research, 12 marzo 2026\nhttps://research.google/blog/protecting-cities-with-ai-driven-flash-flood-forecasting/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #Allagamenti #Meteo #Clima #Scienza #Google #DalCassetto #FAIND",
       "telegram": "Un'AI di Google stima il rischio di allagamenti improvvisi in città fino a 24 ore prima, anche dove non passa nessun fiume."
+    },
+    {
+      "id": "dal-cassetto-14",
+      "aneddoto": 14,
+      "dalle": "2026-12-07T10:42:00Z",
+      "scade": "2026-12-07T12:31:35Z",
+      "video": "https://export-download.canva.com/5Og0A/DAHdCs5Og0A/-1/0-1429291494909182070.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T153456Z&X-Amz-Expires=75399&X-Amz-Signature=9b4cfa34010983a581619fc88ddc18fc61755493aa50f94237f8f2a6ecfadbf9&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2012%3A31%3A35%20GMT",
+      "titolo": "L'AI che aiuta i piloti a evitare le scie degli aerei: -54% nei voli di prova #Shorts",
+      "testo": "Le scie che gli aerei lasciano in cielo possono contribuire al riscaldamento del clima. In un test con i piloti di American Airlines, 70 voli hanno usato previsioni basate sull'intelligenza artificiale per evitare le zone in cui le scie si formano: le scie sono diminuite del 54%. I voli che hanno cambiato rotta hanno bruciato circa il 2% di carburante in più, quindi il vantaggio va valutato insieme al costo. Era un test, non una pratica già diffusa.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Elkin e Sanekommu, \"How AI is helping airlines mitigate the climate impact of contrails\", Google, 8 agosto 2023 (Google Research e American Airlines)\nhttps://blog.google/innovation-and-ai/technology/ai/ai-airlines-contrails-climate-change/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #Aerei #Scie #Clima #Scienza #Google #DalCassetto #FAIND",
+      "telegram": "Un'AI ha aiutato i piloti a evitare le scie degli aerei, ma cambiare rotta costa un po' di carburante: il bilancio va fatto su entrambi i lati."
     }
   ]
 }

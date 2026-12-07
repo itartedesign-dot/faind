@@ -83,7 +83,7 @@
       "titolo": "Le scie che si possono evitare",
       "testo": "Le scie degli aerei possono contribuire al riscaldamento climatico. In settanta voli di prova, previsioni AI hanno aiutato i piloti a evitare le condizioni che le formano: le scie sono diminuite del cinquantaquattro per cento. Quei voli hanno consumato un po’ più carburante. Il beneficio climatico va valutato considerando entrambi gli effetti.",
       "fonte": "Google Research, sperimentazione con American Airlines",
-      "verificato": false
+      "verificato": true
     },
     {
       "titolo": "Semafori che si parlano meglio",
@@ -180,6 +180,10 @@
     {
       "n": 13,
       "day": "2026-11-19"
+    },
+    {
+      "n": 14,
+      "day": "2026-12-07"
     }
   ]
 }
