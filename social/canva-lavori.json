@@ -1,12 +1,12 @@
 {
-  "day": "2026-11-30",
-  "url": "https://export-download.canva.com/IfdJU/DAHcX8IfdJU/-1/0/0002-7104952191824592138.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261129T123319Z&X-Amz-Expires=72870&X-Amz-Signature=2a7d9c3cd6bcadea5dd7eaf6c520461853882a89d92e2458af5aa417ff3e58cf&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2030%20Nov%202026%2008%3A47%3A49%20GMT",
-  "design_id": "DAHcX8IfdJU",
-  "mantra_n": 15,
-  "mantra": "You asked for a source. It wrote that too.",
+  "day": "2026-12-07",
+  "url": "https://export-download.canva.com/H6vgo/DAHdB7H6vgo/-1/0/0002-2740964881789296034.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T141024Z&X-Amz-Expires=75615&X-Amz-Signature=89662f62f15156e7825edd1168f593618b0267321c9448ef944db8a4b9351792&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2007%20Dec%202026%2011%3A10%3A39%20GMT",
+  "design_id": "DAHdB7H6vgo",
+  "mantra_n": 17,
+  "mantra": "Doubt is human. With a chatbot, you have to ask for it.",
   "ruoli": [
     "AI Engineer",
     "Machine Learning Engineer",
-    "Data Engineer"
+    "AI / Data Architect"
   ]
 }
