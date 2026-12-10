@@ -89,7 +89,7 @@
       "titolo": "Semafori che si parlano meglio",
       "testo": "A volte il problema non è quante auto ci sono, ma come le facciamo fermare. Project Green Light usa l’AI per suggerire agli ingegneri comunali modifiche ai tempi dei semafori. L’obiettivo è ridurre fermate e ripartenze inutili. Prima di costruire una strada nuova, si può provare a coordinare meglio quella esistente.",
       "fonte": "Google Research",
-      "verificato": false
+      "verificato": true
     },
     {
       "titolo": "Sapere quanto vento arriverà",
@@ -184,6 +184,10 @@
     {
       "n": 14,
       "day": "2026-12-07"
+    },
+    {
+      "n": 15,
+      "day": "2026-12-10"
     }
   ]
 }

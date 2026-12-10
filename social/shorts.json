@@ -140,6 +140,16 @@
       "titolo": "L'AI che aiuta i piloti a evitare le scie degli aerei: -54% nei voli di prova #Shorts",
       "testo": "Le scie che gli aerei lasciano in cielo possono contribuire al riscaldamento del clima. In un test con i piloti di American Airlines, 70 voli hanno usato previsioni basate sull'intelligenza artificiale per evitare le zone in cui le scie si formano: le scie sono diminuite del 54%. I voli che hanno cambiato rotta hanno bruciato circa il 2% di carburante in più, quindi il vantaggio va valutato insieme al costo. Era un test, non una pratica già diffusa.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Elkin e Sanekommu, \"How AI is helping airlines mitigate the climate impact of contrails\", Google, 8 agosto 2023 (Google Research e American Airlines)\nhttps://blog.google/innovation-and-ai/technology/ai/ai-airlines-contrails-climate-change/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #Aerei #Scie #Clima #Scienza #Google #DalCassetto #FAIND",
       "telegram": "Un'AI ha aiutato i piloti a evitare le scie degli aerei, ma cambiare rotta costa un po' di carburante: il bilancio va fatto su entrambi i lati."
+    },
+    {
+      "id": "dal-cassetto-15",
+      "aneddoto": 15,
+      "dalle": "2026-12-10T10:42:00Z",
+      "scade": "2026-12-10T12:25:13Z",
+      "video": "https://export-download.canva.com/9LHd8/DAHdUt9LHd8/-1/0-2597975906577802231.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261210%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T033114Z&X-Amz-Expires=32039&X-Amz-Signature=8b7c895d22d5678aa8b3876ff79b068341e734aea165ea1f241c1a2fd6ecbb34&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2010%20Dec%202026%2012%3A25%3A13%20GMT",
+      "titolo": "L'AI che suggerisce come regolare i semafori per fermare meno auto #Shorts",
+      "testo": "Quante volte ti sei fermato a un semaforo rosso con la strada vuota? Project Green Light di Google Research usa l'intelligenza artificiale e i dati di Google Maps per suggerire agli ingegneri del traffico di una città come cambiare i tempi dei semafori, così da ridurre le fermate e le ripartenze. Sono solo suggerimenti: sono i tecnici del Comune a decidere. Le prime stime indicano un potenziale di fino al 30% di fermate in meno, ma il progetto è ancora in fase di ricerca.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Google Research, \"Project Green Light\"; Ari Marini, \"Project Green Light: how AI can help cities cut emissions at intersections\", Google, 29 luglio 2024\nhttps://sites.research.google/greenlight/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #Semafori #Traffico #Citta #Mobilita #Google #DalCassetto #FAIND",
+      "telegram": "Un'AI di Google suggerisce ai Comuni come regolare i semafori per far fermare meno le auto: a decidere restano gli ingegneri del traffico."
     }
   ]
 }
