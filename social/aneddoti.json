@@ -95,7 +95,7 @@
       "titolo": "Sapere quanto vento arriverà",
       "testo": "Una turbina produce energia quando arriva il vento. La rete elettrica, però, deve organizzarsi prima. DeepMind ha sperimentato un’AI che prevedeva la produzione eolica trentasei ore in anticipo, usando meteo e dati delle turbine. Sapere prima quanta energia aspettarsi rende più semplice programmare la sua fornitura.",
       "fonte": "Google DeepMind",
-      "verificato": false
+      "verificato": true
     },
     {
       "titolo": "Raffreddare i computer con meno energia",
@@ -188,6 +188,10 @@
     {
       "n": 15,
       "day": "2026-12-10"
+    },
+    {
+      "n": 16,
+      "day": "2026-12-14"
     }
   ]
 }

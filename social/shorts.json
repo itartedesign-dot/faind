@@ -150,6 +150,16 @@
       "titolo": "L'AI che suggerisce come regolare i semafori per fermare meno auto #Shorts",
       "testo": "Quante volte ti sei fermato a un semaforo rosso con la strada vuota? Project Green Light di Google Research usa l'intelligenza artificiale e i dati di Google Maps per suggerire agli ingegneri del traffico di una città come cambiare i tempi dei semafori, così da ridurre le fermate e le ripartenze. Sono solo suggerimenti: sono i tecnici del Comune a decidere. Le prime stime indicano un potenziale di fino al 30% di fermate in meno, ma il progetto è ancora in fase di ricerca.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Google Research, \"Project Green Light\"; Ari Marini, \"Project Green Light: how AI can help cities cut emissions at intersections\", Google, 29 luglio 2024\nhttps://sites.research.google/greenlight/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #Semafori #Traffico #Citta #Mobilita #Google #DalCassetto #FAIND",
       "telegram": "Un'AI di Google suggerisce ai Comuni come regolare i semafori per far fermare meno le auto: a decidere restano gli ingegneri del traffico."
+    },
+    {
+      "id": "dal-cassetto-16",
+      "aneddoto": 16,
+      "dalle": "2026-12-14T10:42:00Z",
+      "scade": "2026-12-14T12:27:29Z",
+      "video": "https://export-download.canva.com/6lBmg/DAHdss6lBmg/-1/0-3325307660628298309.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T194330Z&X-Amz-Expires=60239&X-Amz-Signature=e991ed82fab773fabfe63759ba8395b89c7fa3fae10a23a69acf5e20e818b013&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2012%3A27%3A29%20GMT",
+      "titolo": "L'AI che prevede il vento 36 ore prima per rendere più utile l'energia eolica #Shorts",
+      "testo": "Il vento non soffia quando serve alla rete elettrica, e per questo l'energia eolica vale meno di quella che si può programmare. DeepMind e Google hanno addestrato una rete neurale su previsioni del tempo e dati storici delle turbine per prevedere la produzione di un gruppo di parchi eolici negli Stati Uniti con 36 ore di anticipo, così da poter proporre alla rete gli impegni di consegna con un giorno di anticipo. Il valore dell'energia eolica è salito di circa il 20% rispetto a non fare alcun impegno. Erano risultati preliminari di una sperimentazione del 2019.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Elkin e Witherspoon, \"Machine learning can boost the value of wind energy\", Google DeepMind, 26 febbraio 2019\nhttps://deepmind.google/discover/blog/machine-learning-can-boost-the-value-of-wind-energy/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #EnergiaEolica #Rinnovabili #Energia #Scienza #DeepMind #DalCassetto #FAIND",
+      "telegram": "Un'AI di DeepMind prevedeva quanta energia avrebbero prodotto le turbine eoliche con 36 ore di anticipo: sapere prima vale molto."
     }
   ]
 }
