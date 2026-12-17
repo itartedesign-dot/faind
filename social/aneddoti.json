@@ -107,7 +107,7 @@
       "titolo": "Dieci giorni di meteo in poco tempo",
       "testo": "Per prevedere il meteo servono calcoli enormi. GraphCast ha mostrato che un’AI può produrre previsioni globali a dieci giorni e superare un importante modello tradizionale su molti dei parametri valutati. Non significa indovinare ogni pioggia. Significa offrire ai meteorologi un altro strumento potente da confrontare e usare.",
       "fonte": "Google DeepMind",
-      "verificato": false
+      "verificato": true
     },
     {
       "titolo": "Prevedere più futuri possibili",
@@ -192,6 +192,10 @@
     {
       "n": 16,
       "day": "2026-12-14"
+    },
+    {
+      "n": 18,
+      "day": "2026-12-17"
     }
   ]
 }

@@ -160,6 +160,16 @@
       "titolo": "L'AI che prevede il vento 36 ore prima per rendere più utile l'energia eolica #Shorts",
       "testo": "Il vento non soffia quando serve alla rete elettrica, e per questo l'energia eolica vale meno di quella che si può programmare. DeepMind e Google hanno addestrato una rete neurale su previsioni del tempo e dati storici delle turbine per prevedere la produzione di un gruppo di parchi eolici negli Stati Uniti con 36 ore di anticipo, così da poter proporre alla rete gli impegni di consegna con un giorno di anticipo. Il valore dell'energia eolica è salito di circa il 20% rispetto a non fare alcun impegno. Erano risultati preliminari di una sperimentazione del 2019.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Elkin e Witherspoon, \"Machine learning can boost the value of wind energy\", Google DeepMind, 26 febbraio 2019\nhttps://deepmind.google/discover/blog/machine-learning-can-boost-the-value-of-wind-energy/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #EnergiaEolica #Rinnovabili #Energia #Scienza #DeepMind #DalCassetto #FAIND",
       "telegram": "Un'AI di DeepMind prevedeva quanta energia avrebbero prodotto le turbine eoliche con 36 ore di anticipo: sapere prima vale molto."
+    },
+    {
+      "id": "dal-cassetto-18",
+      "aneddoto": 18,
+      "dalle": "2026-12-17T10:42:00Z",
+      "scade": "2026-12-17T11:56:02Z",
+      "video": "https://export-download.canva.com/v-QMk/DAHd-jv-QMk/-1/0-5087341323910481957.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261216%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T163104Z&X-Amz-Expires=69898&X-Amz-Signature=a1e94f7eeb3757d4a8c88317f7bf25fec459bd10b9b5bd19b4ba209e52fcbcb6&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2017%20Dec%202026%2011%3A56%3A02%20GMT",
+      "titolo": "GraphCast: l'AI che prevede il meteo a 10 giorni in meno di un minuto #Shorts",
+      "testo": "Per prevedere il meteo servono calcoli enormi, che richiedono ore su un supercomputer. GraphCast, il modello di intelligenza artificiale di Google DeepMind, prevede il tempo in tutto il mondo fino a 10 giorni in meno di un minuto su un solo computer, ed è risultato più accurato del modello tradizionale ECMWF HRES su oltre il 90% degli obiettivi di verifica. Non significa indovinare ogni pioggia: è uno strumento in più, che affianca i metodi tradizionali.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Lam, Sanchez-Gonzalez, Willson et al., \"Learning skillful medium-range global weather forecasting\", Science, 2023 (Google DeepMind); presentazione di Remi Lam, 14 novembre 2023\nhttps://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #Meteo #PrevisioniMeteo #Clima #Scienza #DeepMind #DalCassetto #FAIND",
+      "telegram": "Un'AI di DeepMind prevede il meteo di tutto il mondo a dieci giorni in meno di un minuto, dove un supercomputer impiega ore."
     }
   ]
 }
