@@ -170,6 +170,16 @@
       "titolo": "GraphCast: l'AI che prevede il meteo a 10 giorni in meno di un minuto #Shorts",
       "testo": "Per prevedere il meteo servono calcoli enormi, che richiedono ore su un supercomputer. GraphCast, il modello di intelligenza artificiale di Google DeepMind, prevede il tempo in tutto il mondo fino a 10 giorni in meno di un minuto su un solo computer, ed è risultato più accurato del modello tradizionale ECMWF HRES su oltre il 90% degli obiettivi di verifica. Non significa indovinare ogni pioggia: è uno strumento in più, che affianca i metodi tradizionali.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Lam, Sanchez-Gonzalez, Willson et al., \"Learning skillful medium-range global weather forecasting\", Science, 2023 (Google DeepMind); presentazione di Remi Lam, 14 novembre 2023\nhttps://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #Meteo #PrevisioniMeteo #Clima #Scienza #DeepMind #DalCassetto #FAIND",
       "telegram": "Un'AI di DeepMind prevede il meteo di tutto il mondo a dieci giorni in meno di un minuto, dove un supercomputer impiega ore."
+    },
+    {
+      "id": "dal-cassetto-19",
+      "aneddoto": 19,
+      "dalle": "2026-12-24T10:46:00Z",
+      "scade": "2026-12-24T12:03:17Z",
+      "video": "https://export-download.canva.com/TwdqA/DAHeonTwdqA/-1/0-49084f7f993745e891e790599f3f6e0f.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261223%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261223T205332Z&X-Amz-Expires=54585&X-Amz-Signature=96580f1bce13e0194bb09e4b52d0ee6a1d6323225dec04f31959b2122ad661cd&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2024%20Dec%202026%2012%3A03%3A17%20GMT",
+      "titolo": "L'AI che prevede più futuri possibili del meteo: GenCast #Shorts",
+      "testo": "Il meteo non ha un solo futuro possibile. GenCast, il modello di Google DeepMind, genera un insieme di 50 o più previsioni, ciascuna una possibile evoluzione del tempo, e così stima anche quanto siano probabili le condizioni estreme. Non dice soltanto \"potrebbe succedere\", ma quanto è plausibile.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Ilan Price, Matthew Willson e colleghi, GenCast: previsioni del tempo e rischio di condizioni estreme, Google DeepMind e Nature, 4 dicembre 2024\nhttps://deepmind.google/discover/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #Meteo #PrevisioniMeteo #GenCast #DeepMind #DalCassetto #FAIND",
+      "telegram": "Un modello di Google DeepMind non prevede un solo meteo ma almeno cinquanta scenari possibili, per capire quanto sia probabile il maltempo estremo."
     }
   ]
 }
