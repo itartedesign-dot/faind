@@ -581,8 +581,15 @@ async function main() {
     // ?t=… chiede sempre la copia più recente: senza, due giri a pochi minuti di distanza potrebbero leggere
     // lo stesso stato (il sito tiene le pagine in memoria per una decina di minuti) e ripetere un post su Telegram
     const freshUrl = prevUrl + (prevUrl.includes('?') ? '&' : '?') + 't=' + Date.now();
-    try { prevJson = JSON.parse(await get(freshUrl, 10000)); previous = prevJson.items || []; console.log(`↺ storico: ${previous.length}`); }
-    catch (e) { console.warn('↺ storico non disponibile:', e.message); }
+    // Se la versione online non si legge (es. HTTP 503) NON si riparte da zero: tgState (post già usciti su Telegram,
+    // LinkedIn, YouTube, Facebook) andrebbe perso e tutto verrebbe rifatto. Si riprova e, se serve, il giro si ferma.
+    let lastErr = null;
+    for (let i = 0; i < 4; i++) {
+      try { prevJson = JSON.parse(await get(freshUrl + (i ? '&r=' + i : ''), 10000)); previous = prevJson.items || []; console.log(`↺ storico: ${previous.length}`); lastErr = null; break; }
+      catch (e) { lastErr = e; if (/HTTP 404/.test(e.message)) break; console.warn(`↺ storico non disponibile (tentativo ${i + 1}/4):`, e.message); await new Promise(r => setTimeout(r, 5000 * (i + 1))); }
+    }
+    if (lastErr && !/HTTP 404/.test(lastErr.message)) throw new Error('storico online non leggibile, giro fermato per non perdere lo stato dei post già usciti: ' + lastErr.message);
+    if (lastErr) console.warn('↺ storico non presente (prima pubblicazione):', lastErr.message);
   }
   // Archivio delle pagine notizia permanenti (archivio.json, accanto a news.json): vedi readArchive()
   const archive = prevUrl ? await readArchive(prevUrl.replace(/news\.json.*$/, 'archivio.json'), prevJson) : { items: [] };

@@ -193,6 +193,11 @@ export async function run(data, queue, now = Date.now()) {
     await announce(st, queue, now);
     await missingShort(st, now);
   }
+  // Short con più di 2 giorni senza traccia in tgState.yt (stato perso): il link di Canva è scaduto da tempo, non si
+  // possono più consegnare. Li segno come usciti (il link YouTube si ritrova dal feed del canale) e non avviso ogni giorno.
+  for (const s of queue || []) {
+    if (s && s.id && !st.yt[s.id] && now - new Date(s.dalle).getTime() > 48 * 36e5) st.yt[s.id] = { esito: 'sent', at: s.dalle, tg: 'no', ripristinato: true };
+  }
   const due = (queue || []).filter(s => s && s.id && !st.yt[s.id] && new Date(s.dalle).getTime() <= now);
   if (!due.length) { console.log('→ YouTube: nessuno short da pubblicare in questo giro.'); return 0; }
   if (DRY) {
