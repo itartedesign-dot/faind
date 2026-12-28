@@ -119,7 +119,7 @@
       "titolo": "Disegnare il confine di un incendio",
       "testo": "Durante un incendio, capire dove arrivano le fiamme è essenziale. Google usa AI e immagini satellitari per stimare i confini dei grandi incendi e mostrarli sulle mappe. Non sostituisce gli avvisi delle autorità, ma aiuta a rendere visibile una situazione che cambia. Una mappa utile deve anche sapersi aggiornare.",
       "fonte": "Google Research",
-      "verificato": false
+      "verificato": true
     },
     {
       "titolo": "Cercare un incendio appena nato",
@@ -200,6 +200,10 @@
     {
       "n": 19,
       "day": "2026-12-24"
+    },
+    {
+      "n": 20,
+      "day": "2026-12-28"
     }
   ]
 }

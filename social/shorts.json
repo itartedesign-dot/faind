@@ -180,6 +180,16 @@
       "titolo": "L'AI che prevede più futuri possibili del meteo: GenCast #Shorts",
       "testo": "Il meteo non ha un solo futuro possibile. GenCast, il modello di Google DeepMind, genera un insieme di 50 o più previsioni, ciascuna una possibile evoluzione del tempo, e così stima anche quanto siano probabili le condizioni estreme. Non dice soltanto \"potrebbe succedere\", ma quanto è plausibile.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Ilan Price, Matthew Willson e colleghi, GenCast: previsioni del tempo e rischio di condizioni estreme, Google DeepMind e Nature, 4 dicembre 2024\nhttps://deepmind.google/discover/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #Meteo #PrevisioniMeteo #GenCast #DeepMind #DalCassetto #FAIND",
       "telegram": "Un modello di Google DeepMind non prevede un solo meteo ma almeno cinquanta scenari possibili, per capire quanto sia probabile il maltempo estremo."
+    },
+    {
+      "id": "dal-cassetto-20",
+      "aneddoto": 20,
+      "dalle": "2026-12-28T10:42:00Z",
+      "scade": "2026-12-28T12:05:43Z",
+      "video": "https://export-download.canva.com/X2iPw/DAHfAvX2iPw/-1/0-0a8931b7ed9a48c79bcde235d1ed5f01.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261228T080007Z&X-Amz-Expires=14736&X-Amz-Signature=a86e51fc6e1aba7b30e52e00cb5d432a374c74fcc823833509304f0b6e1fabe9&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2028%20Dec%202026%2012%3A05%3A43%20GMT",
+      "titolo": "L'AI che disegna il confine di un incendio sulle mappe #Shorts",
+      "testo": "Durante un incendio, sapere dove arrivano le fiamme è essenziale. Google usa l'intelligenza artificiale e le immagini dei satelliti per stimare i confini dei grandi incendi e mostrarli su Ricerca e Maps. Non sostituisce le indicazioni delle autorità locali: aiuta a vedere meglio una situazione che cambia.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Zvika Ben-Haim e Omer Nevo, Real-time tracking of wildfire boundaries using satellite imagery, Google Research, 3 febbraio 2023\nhttps://research.google/blog/real-time-tracking-of-wildfire-boundaries-using-satellite-imagery/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #Incendi #Satelliti #GoogleMaps #GoogleResearch #DalCassetto #FAIND",
+      "telegram": "Google usa l'AI e le immagini dei satelliti per disegnare sulle mappe fin dove è arrivato un grande incendio, aggiornandole ogni 10-15 minuti."
     }
   ]
 }
