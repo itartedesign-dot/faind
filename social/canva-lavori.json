@@ -1,12 +1,12 @@
 {
-  "day": "2026-12-14",
-  "url": "https://export-download.canva.com/_WtnQ/DAHdr__WtnQ/-1/0/0002-4648240037725833881.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T185902Z&X-Amz-Expires=50022&X-Amz-Signature=aa307277e077b3919aad421dca53b9c654dbb0e754ac8fc149acd6047695e217&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2008%3A52%3A44%20GMT",
-  "design_id": "DAHdr__WtnQ",
-  "mantra_n": 19,
-  "mantra": "The AI understood the question. Did you understand the answer?",
+  "day": "2026-12-28",
+  "url": "https://export-download.canva.com/nZQhU/DAHe_3nZQhU/-1/0/0002-be63a1cec4914d068174b3057239ae8c.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20261227%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261227T114241Z&X-Amz-Expires=76117&X-Amz-Signature=8c281a1317679a765c65d6d38fd604d1dc4bd4c4f2b39ddbaf94efcf65e7d2a8&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2028%20Dec%202026%2008%3A51%3A18%20GMT",
+  "design_id": "DAHe_3nZQhU",
+  "mantra_n": 22,
+  "mantra": "The photo is perfect. The photographer never existed.",
   "ruoli": [
     "AI Engineer",
-    "Data Engineer",
-    "Machine Learning Engineer"
+    "AI / Data Architect",
+    "Data Engineer"
   ]
 }
