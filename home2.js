@@ -59,7 +59,7 @@
     { k: 'gioca', ids: [], icon: true, link: 'games/' },   // non apre un pannello: porta alla pagina Faind Games (elenco dei giochi: News Rush, Signal Maze e Lost Signal)
     { k: 'transcribe', ids: [], icon: true, link: 'transcribe/' },   // strumento gratuito: audio e video in testo, con lingua e traduzione; porta alla pagina /transcribe/ (14 novembre 2026)
     { k: 'serie', ids: [], icon: true, link: 'series/' },   // porta alla pagina della serie animata FAINDORG (teaser, scene, personaggi)
-    { k: 'production', ids: [], icon: true, link: 'production/en/' },   // FAIND Production: cortometraggi originali e guida gratuita, pagine in inglese (30 dicembre 2026)
+    { k: 'production', ids: [], icon: true, link: 'production/' },   // FAIND Production: cortometraggi originali e guida gratuita, pagine in inglese (30 dicembre 2026)
     { k: 'contatti', ids: ['contatti'] },
     { k: 'sostieni', ids: ['sostieni'] },
     { k: 'feed', ids: ['feed'] }
@@ -338,6 +338,8 @@
     if (h1) h1.textContent = t('intro');
     apps.setAttribute('aria-label', t('nav'));
     $$('[data-h2]').forEach(function (el) { el.textContent = t(el.getAttribute('data-h2')); });
+    var pl = (root.lang || 'it').slice(0, 2);   // Production: la pagina nella lingua scelta (it alla radice, poi en, fr, de)
+    $$('a[data-link="production"]').forEach(function (el) { el.setAttribute('href', 'production/' + (pl === 'it' || ['en', 'fr', 'de'].indexOf(pl) < 0 ? '' : pl + '/')); });
     $$('[data-h2-aria]').forEach(function (el) { el.setAttribute('aria-label', t(el.getAttribute('data-h2-aria'))); });
     if (current) ptitle.textContent = t('t_' + current);
     drawSmv();
