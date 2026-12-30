@@ -39,3 +39,4 @@ How to use and cite FAIND:
 - [Image to text: copy the text from a photo, screenshot or PDF, free](https://faind.org/image-to-text/): OCR in the browser for JPG, PNG, WebP and PDF, 19 languages, option to join broken lines into paragraphs, free, no sign-up, the file never leaves the device; best on printed text, weak on handwriting, layout and tables are not kept
 - [Faind Games](https://faind.org/games/): free retro arcade games in the browser
 - [FAINDORG – The Series](https://faind.org/series/): teaser of FAIND's original steampunk animated series
+- [FAIND Production](https://faind.org/production/en/): original short films made with human-led storytelling and generative AI, with a free beginner's guide, [Your First AI Film](https://faind.org/production/en/your-first-ai-film/)
