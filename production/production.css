@@ -70,3 +70,30 @@ footer{max-width:1120px;margin:0 auto;padding:24px 20px 40px;border-top:1px soli
 .dnote{margin:0 0 16px;padding:4px 0 4px 18px;border-left:3px solid var(--gold)}.dnote p{margin:0 0 6px;color:var(--ink);font-style:italic}.dnote footer{all:unset;font-size:14px;color:var(--mute)}
 .check{list-style:none;padding:0;margin:0 0 16px}.check li{position:relative;padding:8px 0 8px 30px;color:var(--soft);border-bottom:1px solid var(--line)}.check li::before{content:"";position:absolute;left:2px;top:13px;width:14px;height:14px;border:2px solid var(--gold);border-radius:4px}
 @media(max-width:620px){.fest{grid-template-columns:1fr}.top{padding-bottom:10px}}
+/* 31 dicembre 2026: nuova struttura della pagina madre */
+.prodlogo{width:clamp(120px,15vw,170px);margin:0 auto clamp(18px,3vw,28px)}
+.hero{padding:clamp(28px,5vw,56px) 0 clamp(28px,5vw,48px)}
+.lead--pres{max-width:700px;margin:0 0 28px}.lead--pres p{margin:0 0 14px;color:var(--soft);font-size:clamp(17px,2.2vw,20px)}.lead--pres p:first-child{color:var(--ink);font-weight:600}.lead--pres p:last-child{color:var(--ink);font-style:italic;margin-bottom:0}
+.tagline{margin:-4px 0 14px;color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.sub--wide{max-width:720px;margin-bottom:28px}.sub--wide p{margin:0 0 12px}.sub--wide p:last-child{color:var(--ink);font-weight:600}
+.film__txt{display:flex;flex-direction:column}.film__txt p:not(.kicker){flex:1 1 auto;margin-bottom:12px}.film__txt .btn{margin-top:auto}
+.guide{grid-template-columns:150px 1fr;align-items:start}.guide__cover{width:150px;height:auto;border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.6),0 0 0 1px var(--line)}
+.guide__ps p{margin:0 0 12px;color:var(--soft)}.guide__ps p:last-child{margin-bottom:18px;color:var(--ink)}
+.cannes{border:0;padding:0;margin-top:clamp(8px,2vw,24px)}
+.cannes__in{background:radial-gradient(120% 140% at 85% 0%,#1d1608 0%,#0a0805 55%,#000 100%);border:1px solid #6b5426;border-radius:18px;padding:clamp(24px,4.5vw,48px);box-shadow:inset 0 0 0 1px rgba(224,166,74,.12),0 24px 60px rgba(0,0,0,.5)}
+.cannes h2{color:#f3d9a4;font-size:clamp(26px,4.4vw,40px);margin-bottom:20px}
+.eyebrow--gold{color:#c9a45c}
+.cannes__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,44px);align-items:start}
+.cannes__txt p{margin:0 0 14px;color:#d8cdb6;font-size:clamp(16px,2vw,18px)}
+.cannes__film{margin:0;border:1px solid #6b5426;border-radius:14px;overflow:hidden;background:#000}
+.cannes__cover{display:block;width:100%;height:auto}
+.cannes__film figcaption{padding:16px 20px 20px;border-top:1px solid #6b5426}
+.cannes__film h3{margin:0;font-size:24px;color:#f3d9a4}.cannes__film .kicker{margin:2px 0 10px;color:#a8894f!important}
+.cannes__syn{margin:0 0 14px;color:#d8cdb6;font-size:15px}
+.cannes__line{margin:0;display:inline-block;padding:5px 12px;border:1px solid #c9a45c;border-radius:999px;color:#f3d9a4;font-size:13px;font-weight:700;letter-spacing:.06em}
+.cannes__note{margin:10px 0 0;color:#a8957a;font-size:13.5px}
+@media(max-width:720px){.cannes__grid{grid-template-columns:1fr}.guide{grid-template-columns:110px 1fr;gap:16px}.guide__cover{width:110px}}
+@media(max-width:420px){.guide{grid-template-columns:1fr}.guide__cover{width:130px}}
+.guide img.guide__cover{width:150px;height:auto;border-radius:6px}
+@media(max-width:720px){.guide img.guide__cover{width:110px}}
+@media(max-width:420px){.guide img.guide__cover{width:130px}}
