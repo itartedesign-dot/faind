@@ -190,6 +190,16 @@
       "titolo": "L'AI che disegna il confine di un incendio sulle mappe #Shorts",
       "testo": "Durante un incendio, sapere dove arrivano le fiamme è essenziale. Google usa l'intelligenza artificiale e le immagini dei satelliti per stimare i confini dei grandi incendi e mostrarli su Ricerca e Maps. Non sostituisce le indicazioni delle autorità locali: aiuta a vedere meglio una situazione che cambia.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Zvika Ben-Haim e Omer Nevo, Real-time tracking of wildfire boundaries using satellite imagery, Google Research, 3 febbraio 2023\nhttps://research.google/blog/real-time-tracking-of-wildfire-boundaries-using-satellite-imagery/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #Incendi #Satelliti #GoogleMaps #GoogleResearch #DalCassetto #FAIND",
       "telegram": "Google usa l'AI e le immagini dei satelliti per disegnare sulle mappe fin dove è arrivato un grande incendio, aggiornandole ogni 10-15 minuti."
+    },
+    {
+      "id": "dal-cassetto-21",
+      "aneddoto": 21,
+      "dalle": "2026-12-31T10:42:00Z",
+      "scade": "2026-12-31T12:23:07Z",
+      "video": "https://export-download.canva.com/fspbo/DAHfSnfspbo/-1/0-883782d294764a67a2938a57c436970e.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20261231%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261231T063419Z&X-Amz-Expires=20928&X-Amz-Signature=9521715b493e269b9f0149beabe21f64d0636934fe4c1e4c1b1154b97d638106&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2031%20Dec%202026%2012%3A23%3A07%20GMT",
+      "titolo": "FireSat: l'AI che cerca un incendio appena nato dallo spazio #Shorts",
+      "testo": "Un punto caldo visto dallo spazio non è per forza un incendio. FireSat, il progetto di satelliti di Google Research e dei partner di Earth Fire Alliance, punta a usare l'intelligenza artificiale per confrontare ogni zona con le immagini precedenti, tenendo conto anche di meteo e infrastrutture vicine, così da riconoscere gli incendi quando sono ancora piccoli.\n\nDal cassetto di Faindo: storie vere di intelligenza artificiale e scienza.\n\nFonte: Christopher Van Arsdale, A breakthrough in wildfire detection: how a new constellation of satellites can detect smaller wildfires earlier, Google Research, 16 settembre 2024\nhttps://blog.google/outreach-initiatives/sustainability/google-ai-wildfire-detection/\n\nLe notizie sull'intelligenza artificiale ogni giorno: https://faind.org\n\n#Shorts #IntelligenzaArtificiale #AI #Incendi #Satelliti #FireSat #GoogleResearch #DalCassetto #FAIND",
+      "telegram": "Un satellite vede un punto caldo, ma l'AI di FireSat deve capire se è davvero un incendio, confrontandolo con le immagini precedenti e con il meteo."
     }
   ]
 }

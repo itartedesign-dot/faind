@@ -125,7 +125,7 @@
       "titolo": "Cercare un incendio appena nato",
       "testo": "Un punto caldo visto dallo spazio non è automaticamente un incendio. Il progetto FireSat punta a usare l’AI per confrontare immagini, condizioni meteo e osservazioni precedenti, distinguendo i segnali sospetti. L’obiettivo è individuare gli incendi quando sono ancora piccoli. Prima di spegnerli, bisogna riuscire a vederli.",
       "fonte": "progetto FireSat, Google Research",
-      "verificato": false
+      "verificato": true
     }
   ],
   "usati": [
@@ -204,6 +204,10 @@
     {
       "n": 20,
       "day": "2026-12-28"
+    },
+    {
+      "n": 21,
+      "day": "2026-12-31"
     }
   ]
 }
