@@ -1,0 +1,49 @@
+/* FAIND.org — barra comune delle tre divisioni (News, Production, Games), sfondi fissi e accenti.
+   Un solo marchio, tre identità. News blu #4293B9, Production rosso #D8322A, Games giallo #FFC400 / arancio #FF8800. */
+.fdiv{position:relative;z-index:60;background:#080C17;color:#fff;border-bottom:1px solid #16243C;font-family:"Archivo","Helvetica Neue",Arial,system-ui,sans-serif}
+.fdiv::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--fdc,#4293B9)}
+.fdiv__in{display:flex;align-items:center;gap:20px;max-width:1180px;margin:0 auto;padding:6px max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));min-height:54px}
+.fdiv__logo{display:block;color:#fff;line-height:0}
+.fdiv .logo-svg{height:30px;width:auto;display:block}
+.fdiv ul{display:flex;gap:2px;margin:0 0 0 auto;padding:0;list-style:none}
+.fdiv li{margin:0;padding:0}
+.fdiv li a{display:block;padding:7px 14px 6px;text-align:center;text-decoration:none;color:#98A6BD;font-weight:700;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;line-height:1.15;border-bottom:3px solid transparent}
+.fdiv li a small{display:block;margin-top:2px;font-size:.6rem;font-weight:500;letter-spacing:.05em;text-transform:none;opacity:.8}
+.fdiv li a:hover,.fdiv li a:focus-visible{color:#fff}
+.fdiv li a[data-d=news]{--c:#4293B9}.fdiv li a[data-d=prod]{--c:#D8322A}.fdiv li a[data-d=games]{--c:#FFC400}
+.fdiv li a[aria-current=page]{color:#fff;border-bottom-color:var(--c)}
+body:has(.fdiv li a[data-d=prod][aria-current=page]){--fdc:#D8322A}
+body:has(.fdiv li a[data-d=games][aria-current=page]){--fdc:#FFC400}
+@media(max-width:900px){.fdiv li a small{display:none}}
+@media(max-width:640px){.fdiv__in{flex-wrap:wrap;gap:0;padding-top:8px}.fdiv .logo-svg{height:26px}.fdiv ul{order:3;width:100%;margin:6px 0 0}.fdiv li{flex:1}.fdiv li a{padding:9px 4px;font-size:.74rem;letter-spacing:.05em}}
+.pbg,.gbg{position:fixed;inset:0;height:100vh;height:100lvh;z-index:-1;pointer-events:none;background:#00061a center/cover no-repeat}
+.pbg{background-image:url(assets/divisioni/bg-production.webp)}
+.gbg{background-image:url(assets/divisioni/bg-games.webp)}
+@media(max-aspect-ratio:3/4){.pbg{background-image:url(assets/divisioni/bg-production-v.webp)}.gbg{background-image:url(assets/divisioni/bg-games-v.webp)}}
+html:has(body.games-page){background:#00061a}body.games-page{background:transparent!important}
+.games-page .top{display:none}
+.games-page .glogo{display:block;text-align:center;margin:18px auto 0}
+.games-page .glogo img{display:inline-block;width:min(476px,78%);height:auto;filter:drop-shadow(0 0 22px rgba(255,136,0,.25))}
+@media(max-width:700px){.games-page .glogo img{width:min(300px,70%);filter:none}}
+.fdoors__g{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.fdoor{display:grid;grid-template-rows:190px auto;border-radius:14px;overflow:hidden;background:#0a0d18;color:#fff;text-decoration:none;transition:transform .25s}
+.fdoor:hover,.fdoor:focus-visible{transform:translateY(-3px)}
+.fdoor__v{display:block;position:relative;overflow:hidden;border-bottom:4px solid var(--c)}
+.fdoor__v img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.fdoor--prod{--c:#D8322A}.fdoor--games{--c:#FFC400;background:#00061a}
+.fdoor--games .fdoor__v{background:#00061a url(assets/divisioni/bg-games.webp) center/cover;display:grid;place-items:center}
+.fdoor--games .fdoor__v img{width:auto;max-width:90%;height:170px;object-fit:contain}
+.fdoor__t{display:flex;flex-direction:column;align-items:flex-start;padding:20px 22px 22px}
+.fdoor__t small{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
+.fdoor__t strong{font-size:1.35rem;line-height:1.2;margin:6px 0}
+.fdoor__t em{font-style:normal;opacity:.9;font-size:.95rem;margin-bottom:14px;min-height:2.9em}
+.fdoor--games strong{font-family:"Silkscreen",ui-monospace,monospace;font-size:1.1rem}
+.fdoor__go{display:inline-block;padding:9px 16px;border-radius:8px;background:var(--c);color:#fff;font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+.fdoor--games .fdoor__go{color:#1a1200}
+@media(max-width:700px){.fdoors__g{grid-template-columns:1fr}}
+
+/* Home: la barra non ripete il logo (c'è già nell'intestazione sotto) */
+.fdiv--home .fdiv__logo{display:none}.fdiv--home ul{margin:0 auto}
+.brand__svg{height:44px;width:auto;display:block;color:#15213A}
+:root[data-theme="dark"] .brand__svg{color:#fff}
+@media(max-width:640px){.brand__svg{height:36px}.fdiv--home ul{margin:6px 0 0}}

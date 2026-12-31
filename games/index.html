@@ -79,11 +79,14 @@
     footer a { color: var(--cyanL); }
     @media (max-width: 460px) { .game { grid-template-columns: 1fr 1.15fr; gap: 12px; padding: 12px; } .game p.how { font-size: 13px; } }
   </style>
+<link rel="stylesheet" href="../divisioni.css?v=20261231a">
 </head>
-<body>
+<body class="games-page">
+<nav class="fdiv" aria-label="FAIND.org"><div class="fdiv__in"><a class="fdiv__logo" href="../" aria-label="FAIND.org" data-dv="bar-logo"><svg class="logo-svg" viewBox="10 8 630 188" role="img" aria-label="FAIND.org" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor"><path d="M34 34H116Q130 34 130 48V61Q130 73 117 73H75V91H111Q123 91 123 103V115Q123 127 111 127H75V156Q75 169 62 169H34Q21 169 21 156V47Q21 34 34 34Z"/><path d="M372 34H397Q405 34 412 43L465 101V47Q465 34 478 34H503Q516 34 516 47V156Q516 169 503 169H480Q471 169 464 160L411 102V156Q411 169 398 169H372Q359 169 359 156V47Q359 34 372 34Z"/><path fill-rule="evenodd" d="M541 34H567C607 34 630 62 630 101S607 169 567 169H541Q528 169 528 156V47Q528 34 541 34ZM567 75V128C583 128 591 118 591 101S583 75 567 75Z"/></g><rect x="143" y="18" width="204" height="166" rx="23" fill="none" stroke="#4293B9" stroke-width="6"/><g fill="#4293B9"><path fill-rule="evenodd" d="M216 34H239Q249 34 254 45L300 153Q307 169 291 169H269Q260 169 256 159L248 140H205L197 159Q193 169 182 169H163Q148 169 155 153L201 45Q206 34 216 34ZM226 79L215 108H237Z"/><rect x="303" y="34" width="30" height="135" rx="10"/></g></svg></a><ul><li><a data-d="news" href="../" data-dv="bar-news">News<small>Information</small></a></li><li><a data-d="prod" href="../production/" data-dv="bar-prod">Production<small>Cinema</small></a></li><li><a data-d="games" href="../games/" aria-current="page" data-dv="bar-games">Games<small>Entertainment</small></a></li></ul></div></nav>
+<div class="gbg" aria-hidden="true"></div>
 <div class="wrap">
   <div class="top"><a class="brand" href="../" aria-label="FAIND">F<i>A</i><b>I</b>ND</a><a class="back" href="../" id="back">FAIND HOME</a></div>
-  <p class="hall">Faind Arcade<small>Sala Giochi</small></p>
+  <picture class="glogo"><source media="(max-width:700px)" srcset="../assets/divisioni/games-logo-compact.webp"><img src="../assets/divisioni/games-logo.webp" width="1200" height="600" alt="Faind Games" fetchpriority="high"></picture>
   <h1 id="title">Free original <span>arcade games</span> with online leaderboards</h1>
   <p class="lead" id="lead">Retro games in the spirit of 80s and 90s arcades, made with artificial intelligence. Play free in the browser, set a high score and see where you rank.</p>
   <div class="games">
@@ -131,6 +134,7 @@
   </section>
   <footer id="foot">Lost Signal is also on <a href="https://faind.itch.io/lost-signal" rel="noopener">itch.io</a>. All the games are free, run in the browser and need no sign-up. They are made by <a href="../">FAIND</a>, the site that collects the day's AI news.</footer>
 </div>
+<script src="../divisioni.js?v=20261231a" defer></script>
 <script src="../stats.js?v=20261011a" defer></script>
 <script src="../faind-game/config.js?v=20261023a"></script>
 <script type="module">

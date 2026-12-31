@@ -2,6 +2,8 @@
 
 > FAIND (faind.org) is an independent news site about artificial intelligence, updated every hour from Italian and international outlets, official AI company blogs and selected YouTube channels. Every story carries the name and link of the original source; when several outlets report the same story, FAIND groups them and shows who covers it. Languages: Italian, English, French, German. Founder and editor: Paolo Buono (Caltanissetta, Italy). Contact: info@faind.org.
 
+FAIND.org is one brand with three divisions: FAIND News (this site's AI news and guides, at https://faind.org/), FAIND Production (an independent digital film studio making original short films, https://faind.org/production/) and FAIND Games (free original browser arcade games, https://faind.org/games/). News informs, Production tells stories, Games entertains.
+
 How to use and cite FAIND:
 - News pages are collected automatically and not rewritten: for the full text the original source is authoritative. Cite the original outlet, and FAIND for the multi-source comparison.
 - In-depth articles, glossary, topic pages, the AI comparison and "Il punto" are written by the FAIND editorial team. Each shows its author, date of last update and sources.

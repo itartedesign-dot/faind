@@ -255,8 +255,8 @@ body.has-bticker .toast { bottom: calc(56px + env(safe-area-inset-bottom, 0px));
   color: var(--tc, var(--muted)); background: var(--tb, var(--surface-2));
 }
 .tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
-[data-tag="news"]        { --tc: var(--t-news);        --tb: var(--t-news-bg); }
-[data-tag="tool"]        { --tc: var(--t-tool);        --tb: var(--t-tool-bg); }
+[data-tag="news"]        { --tc: #2A7399;              --tb: #E3F1F8; }   /* News = blu FAIND (il rosso è ora di Production) */
+[data-tag="tool"]        { --tc: #44546F;              --tb: #E8ECF2; }
 [data-tag="prezzi"]      { --tc: var(--t-prezzi);      --tb: var(--t-prezzi-bg); }
 [data-tag="download"]    { --tc: var(--t-download);    --tb: var(--t-download-bg); }
 [data-tag="guide"]       { --tc: var(--t-guide);       --tb: var(--t-guide-bg); }
@@ -1196,3 +1196,5 @@ body.has-bticker .toast { bottom: calc(56px + env(safe-area-inset-bottom, 0px));
 
 /* Claim check: etichetta del verdetto (anche nel riquadro della home) */
 .cc__badge { display: inline-block; color: #fff; font-weight: 800; font-size: 12.5px; letter-spacing: .04em; text-transform: uppercase; padding: 3px 9px; border-radius: 6px; }
+:root[data-theme="dark"] [data-tag="news"] { --tc: #6CB8DC; --tb: rgba(66, 147, 185, .16); }
+:root[data-theme="dark"] [data-tag="tool"] { --tc: #AEBBD2; --tb: rgba(174, 187, 210, .12); }
