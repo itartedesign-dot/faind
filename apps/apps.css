@@ -1,0 +1,30 @@
+/* FAIND Apps: quarta divisione. Colore identificativo verde oliva #94A867 (dall'icona ufficiale).
+   Si appoggia a production.css (base scura comune) e a divisioni.css (barra). Non tocca le altre divisioni. */
+:root{--acc:#94A867;--accD:#6E8049;--cream:#F1E1CC}
+.fdiv li a[data-d=apps]{--c:#94A867}
+body:has(.fdiv li a[data-d=apps][aria-current=page]){--fdc:#94A867}
+body:has(.abg){position:relative}
+.abg{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(90% 60% at 80% 0%,rgba(148,168,103,.16),transparent 60%),radial-gradient(70% 50% at 0% 100%,rgba(0,40,110,.35),transparent 70%),#0b0e14}
+.ahero{display:grid;grid-template-columns:1fr auto;gap:clamp(20px,5vw,64px);align-items:center}
+.ahero__ic{width:clamp(120px,20vw,220px);height:auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.5))}
+.ahero h1 em{font-style:normal;color:var(--acc)}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),420px));gap:24px}
+.app{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.app__cover{position:relative;aspect-ratio:16/10;display:grid;place-items:end start;padding:16px;background:linear-gradient(135deg,#1c2a17 0%,#3b4a26 45%,#94A867 130%);border-bottom:3px solid var(--acc)}
+.app__cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.app__tag{position:relative;display:inline-block;padding:5px 11px;border-radius:999px;background:rgba(11,14,20,.78);color:var(--cream);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.app__txt{display:flex;flex-direction:column;flex:1;padding:22px 22px 24px}
+.kicker{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.app__txt h3{font-size:24px;letter-spacing:.03em}
+.app__txt p{margin:0 0 12px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px;padding:0;list-style:none}
+.chips li{padding:5px 11px;border:1px solid #2f3a4f;border-radius:999px;font-size:13px;color:var(--soft)}
+.app__txt .btns{margin-top:auto}
+.btn--olive{background:var(--acc);border-color:var(--acc);color:#121808}
+.btn--soon{border-style:dashed;color:var(--mute);cursor:default}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:16px;margin:0;padding:0;list-style:none}
+.rules li{padding:18px 20px;border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:10px;background:var(--panel)}
+.rules strong{display:block;margin-bottom:4px}
+.rules span{color:var(--soft);font-size:15px}
+.links a{color:var(--acc)}
+@media(max-width:640px){.ahero{grid-template-columns:1fr}.ahero__ic{order:-1;width:104px}}
