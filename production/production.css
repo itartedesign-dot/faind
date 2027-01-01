@@ -98,7 +98,6 @@ footer{max-width:1120px;margin:0 auto;padding:24px 20px 40px;border-top:1px soli
 @media(max-width:720px){.guide img.guide__cover{width:110px}}
 @media(max-width:420px){.guide img.guide__cover{width:130px}}
 .h2ico-wrap{display:flex;align-items:center;gap:12px}.h2ico{height:32px;width:auto;flex:none}
-.cannes__logo{display:block;width:clamp(120px,16vw,170px);height:auto;margin:0 0 clamp(14px,2.4vw,22px)}
 /* 31 dicembre 2026: identità Production (rosso), sfondo fisso, banner, candidature Cannes */
 :root{--acc:#D8322A}
 html{background:#00061a}body{background:transparent}
