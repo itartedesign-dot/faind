@@ -515,6 +515,8 @@ export async function buildSite(out, root, { archive = { items: [] } } = {}) {
     `<url><loc>${SITE}transcribe/</loc><lastmod>2026-11-26</lastmod><priority>0.7</priority></url>`,   // Audio to Text con estrazione audio (15 novembre 2026)
     // FAIND Production (30 dicembre 2026): pagine cinema in inglese, lastmod fisso da aggiornare solo se la pagina cambia davvero
     ...['production/','production/the-station/','production/oscar-and-andre/','production/laundromat/','production/en/','production/en/the-station/','production/en/oscar-and-andre/','production/en/laundromat/','production/fr/','production/fr/the-station/','production/fr/oscar-and-andre/','production/fr/laundromat/','production/de/','production/de/the-station/','production/de/oscar-and-andre/','production/de/laundromat/','production/your-first-ai-film/','production/en/your-first-ai-film/'].map(p => `<url><loc>${SITE}${p}</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>`),
+    // FAIND Originals (1 gennaio 2027): hub in inglese, lastmod fisso da aggiornare solo se la pagina cambia davvero
+    `<url><loc>${SITE}originals/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>`,
     // la serie animata FAINDORG: teaser YouTube e scene
     `<url><loc>${SITE}series/</loc><lastmod>${today}</lastmod><priority>0.7</priority><image:image><image:loc>${SITE}series/img/hero-winter-outpost.webp</image:loc><image:title>FAINDORG, the steampunk animated series by FAIND: a lit outpost on stilts over a snowy valley</image:title></image:image></url>`,
     // pagine dei giochi: con lo screenshot, così Google Immagini li indicizza
